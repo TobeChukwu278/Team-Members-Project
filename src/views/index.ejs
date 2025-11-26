@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title><%= title %></title>
+		<link rel='stylesheet' href="public/styles/style.css">
+	</head>
+	<body>
+		<%- include('partials/header') %>
+		
+		<h1>Hello, <span><%= name %></span> 👋</h1>
+		<h3><%= heading %></h3>
+
+
+		<main>
+		<div class="cardContainer">
+			<% members.forEach(function(member) { %>
+			<div class="card">
+				<a href='team/<%= member.id %>' >
+					<div>
+						<h5><%= member.name %></h5>
+						<p><%= member.role %></p>
+					</div>
+				</a>
+				</div>
+			<% }) %>
+		</div>
+		</main>
+		
+		<a href='/about' class="btn">Go to About</a>
+
+		<%- include('partials/footer') %>
+	</body>
+</html>

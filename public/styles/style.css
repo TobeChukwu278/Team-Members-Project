@@ -1,0 +1,118 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	list-style: none;
+	text-decoration: none;
+	font-family: sans-serif;
+}
+
+body {
+	padding: 2rem;
+	background: blue;
+}
+
+
+/*navigation styling*/
+header {
+	display: flex;
+	justify-content: space-between;
+	padding-bottom: 19px;
+}
+
+header > nav {
+	display: flex;
+	gap: 2em;
+	& > a {
+		color: green;
+		border: 2px solid gray;
+		border-radius: 7px;
+		padding: 3px;
+	}
+}
+
+
+/*footer styling*/
+.footerHR {
+	padding: 1rem 4rem;
+}
+footer {
+	text-align: center;
+}
+
+/*home page styles*/
+h1 {
+	margin: .5rem 1rem;
+	color: #f1f1f1;
+
+	& > span {
+		color: #000;
+	}
+}
+
+/*card container styles*/
+main {
+	display: flex;
+	justify-content: center;
+}
+.cardContainer {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 2rem;
+	/*row-gap: 2fr;*/
+}
+
+/*card styles*/
+.card {
+	/*border: 2px solid black;*/
+	padding: 2rem;
+	border-radius: 12px;
+	/*glass look*/
+	background: rgba(256, 256, 256, 0.06);
+	/*translucent fill*/
+	backdrop-filter: blur(8px) saturate(120%);
+	-webkit-backdrop-filter: blur(8px) saturate(120%);
+	/*border and subtle inner highlight*/
+	border: 1px solid rgba(256, 256, 256, 0.12);
+	box-shadow: 0 20px 40px rgba(2, 6, 23, 0.6);
+	/*box-shadow: 0 20px 8px rgba(14, 165, 233, 0.03);*/
+	/*box-shadow: inset 0 1px 9 rgba(255, 255, 255, 0.3);*/
+
+	-webkit-font-smooting: antialiased;
+	-moz-osx-font-smooting: antialiased;
+	text-align: left;
+
+	& > div > p {}
+}
+h5 {
+		margin: 0 0 8px;
+		font-size: 18px;
+		color: #e6f7ff;
+		letter-spacing: .2px;
+	}
+p {
+		margin: 0 0 16px;
+		font-size: 14px;
+		color: rgba(230, 247, 255, 0.88);
+		letter-spacing: .2px;
+		line-height: 1.5;
+	}
+
+
+	/*about btn style*/
+	.btn {
+		display: inline-block;
+		padding: 20px 14px;
+		background: linear-gradient(180deg, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.2));
+		border-radius: 10px;
+		border: 1px solid rgba(255, 255, 255, 0.12);
+		color: #e6f7ff;
+		font-weight: 700;
+		backdrop-filter: blur(6px);
+		box-shadow: 0 6px 18px rgba(2, 6, 23, 0.45);
+		transition: transform 160ms ease, box-shadow 160ms ease;
+	}
+	.btn :hover {
+		transform: translateY(-2px);
+		box-shadow: rgba(2, 6, 23, 0.55);
+	}
