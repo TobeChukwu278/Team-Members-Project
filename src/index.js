@@ -1,4 +1,4 @@
-const fastify = require('fastify')();
+const fastify = require('fastify')({ logger: true });
 const fastifyStatic = require('@fastify/static')
 const members = require('../members')
 const path = require('path');

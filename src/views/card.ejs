@@ -1,45 +1,53 @@
 <!DOCTYPE html>
 <html>
-	<head>
-		<title><%= member.name %></title>
-		<link rel='stylesheet' href="public/styles/style.css">
-	</head>
 
-	<body>
-		<%- include('partials/header') %>
-		<div>
-			<h1>Member Id:</h1>
-			<%= member.id %>
-		</div>
-		<div>
-		</div>
-		<h2>Name: </h2>
-			<%= member.name %>
-		</div>
-		<div>
-			<h2>Role :</h2>
-			<%= member.role %>
-		</div>
-		<div>
-			<h2>Bio :</h2>
-			<%= member.bio %>
-		</div>
-		<div>
-			<h2>Skills :</h2>
-			<%= member.skills%>
-		</div>
-		
-		<div>
-			<h2>Socials :</h2>
-			<!-- <%= member.socials %> -->
-			<ul>
-				<% for (let key in member.socials) { %>
-				<li><%= key %>: <%= member.socials[key] %></li>
-				<% } %>
-			</ul>
+<head>
+	<title>
+		<%= member.name %>
+	</title>
+	<link rel='stylesheet' href="/public/styles/style.css">
+</head>
+
+<body>
+	<%- include('partials/header') %>
+		<div class="teamMemberCard">
+			<div>
+				<div class="id">
+					<h1>Member Id:</h1>
+					<%= member.id %>
+				</div>
+				<div>
+					<h2>Name: </h2>
+					<%= member.name %>
+				</div>
+				<div>
+					<h2>Role :</h2>
+					<%= member.role %>
+				</div>
+				<div>
+					<h2>Bio :</h2>
+					<%= member.bio %>
+				</div>
+				<div>
+					<h2>Skills :</h2>
+					<%= member.skills%>
+				</div>
+
+				<div>
+					<h2>Socials :</h2>
+					<!-- <%= member.socials %> -->
+					<ul>
+						<% for (let key in member.socials) { %>
+							<li>
+								<%= key %>: <%= member.socials[key] %>
+							</li>
+							<% } %>
+					</ul>
+				</div>
+			</div>
 		</div>
 
 		<a href="/" class="btn">Go back to home</a>
 		<%- include('partials/footer') %>
-	</body>
+</body>
 <html>
